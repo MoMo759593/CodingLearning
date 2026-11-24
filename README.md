@@ -7,6 +7,7 @@
 
 ## python
 主要内容为numpy＆pandas，施工中  
+*[跳转代码](.\python)*
 
 ## java
 主要内容为课堂示例和课后练习  
