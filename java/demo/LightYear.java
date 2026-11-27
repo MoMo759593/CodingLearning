@@ -1,3 +1,5 @@
+package demo;
+
 // 比对 25/4 的不同结果
 public class LightYear {
     public static void main(String[] args){

@@ -1,3 +1,5 @@
+package demo;
+
 // 最有效计算 22*8
 public class EfficientDivision {
     public static void main(String[] args){

@@ -1,3 +1,5 @@
+package demo;
+
 public class DataTypeDemo {
     public static void main(String[] args){
         double d = .00001005;

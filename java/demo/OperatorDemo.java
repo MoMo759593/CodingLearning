@@ -1,3 +1,5 @@
+package demo;
+
 public class OperatorDemo {
     public static void main(String[] args){
         int x = 5;

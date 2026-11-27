@@ -1,3 +1,5 @@
+package demo;
+
 // 一元二次方程通解
 import java.util.Scanner;
 public class LinerEquationin2Unknowns {
